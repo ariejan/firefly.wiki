@@ -1,3 +1,4 @@
 Welcome to the FireFly wiki!
 
 * [[Frequently Asked Questions|faq]]
+* [[API|API]]

@@ -1,0 +1,9 @@
+h3. MySQL is case-insensitive. I.e. 'a' and 'A' are the same to MySQL
+
+MySQL, by default, does not do case sensitivity. This poses a problem for Firefly because there can be made no distinction between '1a3' and '1A3'. 
+
+To make MySQL case sensitive for the `code` field, issue the following MySQL query:
+
+<pre><code>ALTER TABLE firefly_urls MODIFY `code` varchar(255) CHARACTER SET utf8 COLLATE utf8_bin;</code></pre>
+
+_Although this query is non-destructive, please make sure you make backup of your database before running it._

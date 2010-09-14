@@ -1,1 +1,3 @@
-Welcome to the firefly wiki!
+Welcome to the FireFly wiki!
+
+* [[FAQ]]

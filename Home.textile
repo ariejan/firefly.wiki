@@ -1,4 +1,5 @@
 Welcome to the FireFly wiki!
 
 * "Setup Firefly in 2.5 minutes on Heroku":http://aj.gs/1B
+* "Setup Firefly in 2.5 minutes on Heroku Screen Cast":http://aj.gs/23
 * [[Frequently Asked Questions|faq]]

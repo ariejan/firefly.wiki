@@ -1,6 +1,6 @@
 Welcome to the FireFly wiki!
 
-* [[Firefly API]]
+* [[Firefly-API]]
 
 * How to enable [[QR-Code-support]]
 * Setup Firefly in 2.5 minutes on Heroku. Read the "original article":http://aj.gs/1B or watch the "screencast":http://aj.gs/23

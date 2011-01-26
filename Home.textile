@@ -1,4 +1,5 @@
 Welcome to the FireFly wiki!
 
+* [[How to setup QR Code support|qrcodes]]
 * Setup Firefly in 2.5 minutes on Heroku. Read the "original article":http://aj.gs/1B or watch the "screencast":http://aj.gs/23
 * [[Frequently Asked Questions|faq]]

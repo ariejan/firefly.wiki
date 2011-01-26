@@ -7,6 +7,11 @@ As of version 1.2.0 of Firefly, QR Code support is disabled by default. If you w
 * `barby`
 * `png`
 
+Or, add them to your Gemfile:
+
+    gem 'barby'
+    gem 'png'
+
 When Firefly is able to load those gems, QR Code support will be enabled automatically (you may need to restart your server, though).
 
 ## How to use QR Codes

@@ -1,3 +1,0 @@
-Welcome to the FireFly wiki!
-
- * "Firefly 2.0 API v1 Spec":Firefly-2-API-v1
